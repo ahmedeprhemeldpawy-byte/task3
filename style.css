@@ -1,0 +1,33 @@
+body{
+   background-image: url(bg.jpeg.jpeg)
+}
+h1{
+   color: brown;
+}
+p{
+   color: rgb(72, 0, 255);
+}
+h2{
+   color: blueviolet;
+}
+h3{
+color: blueviolet;
+}
+h4{
+color: blueviolet;
+}
+h5{
+color: blueviolet;
+}
+h6{
+color: blueviolet;
+}
+table{
+   color: rgb(42, 165, 63);
+}
+ol{
+   color: aquamarine;
+}
+ul{
+   color: aquamarine;
+}
